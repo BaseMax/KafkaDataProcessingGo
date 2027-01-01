@@ -1,6 +1,6 @@
 module github.com/BaseMax/KafkaDataProcessingGo
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/go-faker/faker/v4 v4.1.1
@@ -22,6 +22,6 @@ require (
 	github.com/prometheus/procfs v0.10.1 // indirect
 	github.com/spf13/pflag v1.0.5 // indirect
 	golang.org/x/sys v0.8.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 )
